@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اختبارات فيزياء 3</title>
+<meta name="claude:search" content="اختبار تفاعلي من أربعة نماذج لمادة الفيزياء 3 عن الضوء والمرايا والعدسات. يختار الطالب المصطلح المناسب، ويحدد الصح والخطأ، ويجيب على أسئلة الاختيار من متعدد ثم يصحح ويرى درجته من 15. يشبه ورقة اختبار مدرسية بعلامات تصحيح ملونة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Noto+Kufi+Arabic:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clear exam sheet for self-study
+   IDEA: a printed school exam paper that grades itself
+   PICTURE: the paper itself, with a spectrum line from the prism of the subject
+   COLOUR and TYPE: white paper, near-black ink, violet accent; Kufi titles, Plex Arabic body
+   LAYOUT: tabs for the four models, one column of questions, sticky score bar */
+:root{color-scheme:light dark;--bg:light-dark(#f3f2f7,#121118);--paper:light-dark(#fff,#1c1a24);--ink:light-dark(#17151f,#ecebf3);--mute:light-dark(#625e70,#a7a3b6);--line:light-dark(#dedbe8,#34303f);--acc:light-dark(#4b3fd1,#a99fff);--accs:light-dark(#ecebff,#2a2547);--ok:light-dark(#127a45,#5fd49a);--oks:light-dark(#e3f6eb,#173326);--bad:light-dark(#c4321c,#ff8a76);--bads:light-dark(#fde9e5,#3a1d19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.3;margin:0}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--paper);border-bottom:1px solid var(--line);padding:22px max(4vw,16px) 0}
+.spec{height:6px;background:linear-gradient(90deg,#d63a2f,#f08c1d,#f2cf2b,#3aa655,#2f7fd6,#5b3fc9,#9b3fb8);border-radius:3px;margin-bottom:16px}
+.top h1{font-size:clamp(24px,4vw,36px)}
+.top p{margin:4px 0 14px;color:var(--mute)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:0}
+.tab{flex:none;border:1px solid var(--line);border-bottom:none;background:transparent;padding:10px 16px;border-radius:10px 10px 0 0;cursor:pointer;min-height:44px;text-align:start;line-height:1.35}
+.tab small{display:block;color:var(--mute);font-size:13px}
+.tab[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tab[aria-selected=true] small{color:#e5e2ff}
+</style>
+<header class="top">
+  <div class="spec"></div>
+  <h1>اختبارات الفيزياء 3 — نماذج الإجابة</h1>
+  <p>أربعة نماذج، كل نموذج من 15 درجة. جاوبي ثم اضغطي «صحّحي».</p>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+</header>
+
+<style>
+main{max-width:860px;margin:0 auto;padding:24px max(4vw,14px) 120px}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,30px)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:8px}
+.head h2{font-size:clamp(18px,2.6vw,22px)}
+.head span{color:var(--mute);font-size:14px}
+.qh{background:var(--accs);border-radius:8px;padding:10px 14px;margin:26px 0 12px;font-weight:700}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.bank span{border:1px dashed var(--acc);color:var(--acc);border-radius:20px;padding:2px 12px;font-size:14px}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 8px;border-bottom:1px solid var(--line);border-radius:8px}
+.n{font-weight:700;color:var(--mute)}
+select{min-height:44px;font-size:16px;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:6px 10px;max-width:100%}
+.tf{display:flex;gap:6px}
+.tf button{width:48px;height:44px;border:1px solid var(--line);background:var(--paper);border-radius:8px;cursor:pointer;font-size:20px;font-weight:700}
+.tf button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px}
+.card p{margin:0 0 10px;font-weight:500}
+.card p b{color:var(--mute)}
+.opt{display:flex;gap:10px;align-items:center;width:100%;text-align:start;border:1px solid var(--line);background:transparent;border-radius:8px;padding:8px 10px;margin-top:6px;cursor:pointer;min-height:44px}
+.opt i{font-style:normal;font-weight:700;color:var(--mute);direction:ltr;width:1.4em}
+.opt[aria-pressed=true]{border-color:var(--acc);background:var(--accs)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.fig{max-width:260px;margin:4px 0 8px}
+.fig svg{width:100%;height:auto;display:block}
+.ok{background:var(--oks)!important;border-color:var(--ok)!important}
+.bad{background:var(--bads)!important;border-color:var(--bad)!important}
+.fix{grid-column:2/-1;font-size:14px;color:var(--ok);font-weight:700}
+.card .fix{display:block;margin-top:8px}
+@media(max-width:640px){.mc{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:24px minmax(0,1fr)}.row>select,.row>.tf{grid-column:2}}
+</style>
+<main><section class="sheet" id="sheet" aria-live="polite"></section></main>
+
+<style>
+.bar{position:fixed;inset-inline:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:10px max(4vw,14px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;z-index:5}
+.score{font-weight:700}
+.score em{font-style:normal;font-family:"Noto Kufi Arabic",sans-serif;font-size:22px;color:var(--acc)}
+.acts{display:flex;gap:8px}
+.btn{min-height:44px;padding:0 20px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;font-weight:700}
+.btn.g{background:transparent;color:var(--acc)}
+</style>
+<div class="bar"><div class="score" id="score"></div><div class="acts"><button class="btn" id="check">صحّحي</button><button class="btn g" id="reset">إعادة</button></div></div>
+
+<script>
+{
+const T='<span class="ltr">',E='</span>';
+const MIRROR=`<svg viewBox="0 0 260 150" aria-label="مرآة مقعرة وجسم بين مركز التكور والبؤرة"><g stroke="currentColor" fill="none" stroke-width="1.4"><line x1="10" y1="75" x2="245" y2="75"/><path d="M215 12 Q252 75 215 138" stroke-width="5" stroke="#2f7fd6"/><path d="M145 50 L225 50 L60 125"/><path d="M145 50 L220 125 L60 125"/><line x1="145" y1="75" x2="145" y2="50" stroke-width="3" stroke="#d63a2f"/><line x1="60" y1="75" x2="60" y2="125" stroke-width="3" stroke="#3a6bd6"/></g><g fill="currentColor" font-size="11" font-family="sans-serif"><circle cx="120" cy="75" r="2.5"/><circle cx="170" cy="75" r="2.5"/><text x="116" y="90">C</text><text x="166" y="90">F</text><text x="236" y="72">M</text><text x="128" y="44">الجسم</text><text x="40" y="142">الصورة</text></g></svg>`;
+const REFR=`<svg viewBox="0 0 200 130" aria-label="ضوء ينكسر من الهواء إلى الزجاج"><rect x="0" y="70" width="200" height="60" fill="#8fd3ef" opacity=".6"/><g stroke="currentColor" fill="none" stroke-width="1.6"><line x1="100" y1="8" x2="100" y2="128" stroke-dasharray="4 4"/><line x1="65" y1="10" x2="100" y2="70" stroke="#c4321c" stroke-width="2.4"/><line x1="100" y1="70" x2="119" y2="125" stroke="#c4321c" stroke-width="2.4"/></g><text x="66" y="22" font-size="11" fill="currentColor" font-family="sans-serif" transform="translate(0 0)">30.0°</text></svg>`;
+
+const D=[
+{t:'اختبار الفصل (5،4) – الفيزياء 3 (1-3)',m:'نموذج ٢',
+bank:['الاستقطاب','المرآة المحدبة','الحيود','المحور الرئيس','المرآة المقعرة'],
+match:[['انحناء الضوء حول الحواجز',2],['انتاج ضوء يتذبذب في مستوى واحد',0],['خط مستقيم عمودي على سطح المرآة حيث يقسمها إلى نصفين',3],['سطح عاكس حوافّه منحنية بعيداً عن المشاهد',1]],
+tf:[[`سرعة الضوء في الفراغ ${T}3 × 10<sup>8</sup> m / s${E}`,1],['اللون الأرجواني لون متمم للون الأخضر',1],[`يُرمز لزاوية السقوط بالرمز ${T}θ<sub>r</sub>${E}`,0],['البُعد البؤري يمثّل المسافة بين قطب المرآة ومركز التكوّر',0],['المرايا المحدبة تعمل على توسيع مجال الرؤية',1]],
+mc:[{q:'الوسط الذي يمر الضوء من خلاله ولا يسمح للأجسام أن تُرى بوضوح يُسمى:',o:['الوسط الشفاف','الوسط شبه الشفاف','الوسط غير الشفاف','الوسط المعتم'],a:1},
+{q:'الالوان الأساسية للضوء هي:',o:['الأحمر – الأسود - الازرق','الأحمر – الأخضر – الأصفر','الأحمر – الأخضر – الأسود','الأحمر – الأخضر - الازرق'],a:3},
+{q:'يُسمى القانون الذي يوضح مدى انخفاض شدة الضوء عندما يعبر من خلال مرشح استقطاب ثانٍ قانون مالوس وهو يأخذ الصورة الرياضية التالية:',o:[`${T}I<sub>1</sub> = I<sub>2</sub> COS<sup>2</sup> θ${E}`,`${T}I<sub>2</sub> = I<sub>1</sub> COS<sup>2</sup> θ${E}`,`${T}I<sub>2</sub> = I<sub>1</sub> COS θ${E}`,`${T}I<sub>1</sub> = I<sub>2</sub> COS θ${E}`],a:1},
+{q:'الصورة التي تتكون من التقاء الأشعة المنعكسة ويمكن جمعها على حاجز تسمى صورة ............',o:['حقيقية','خيالية','مقلوبة','مصغرة'],a:0},
+{q:'الصور المتكونة في المرايا المستوية تكون دائماً:',o:['خيالية معتدلة مكبرة','خيالية معتدلة مصغرة','خيالية معتدلة طولها طول الجسم','حقيقية مقلوبة طولها طول الجسم'],a:2},
+{q:`وضع جسم طوله ${T}2 cm${E} أمام مرآة مقعرة نصف قطرها ${T}20 cm${E} وعلى بُعد ${T}30 cm${E} منها. فما بُعد الصورة؟`,o:['15 cm','20 cm','25 cm','30 cm'],a:0}]},
+
+{t:'اختبار الفصل (6،5) – الفيزياء 3 (1-3)',m:'نموذج ١',
+bank:['العدسات اللالونيّة','طول النظر','الانعكاس غير المنتظم','قصر النظر','المرآة المقعرة'],
+match:[['تشتت الضوء عن سطح خشن',2],['سطح عاكس حوافّه منحنية نحو المشاهد',4],['نظام مكون من عدستين أو أكثر (كعدسة محدبة مع عدسة مقعرة) لهما معاملا انكسار مختلفين',0],['عيب في الرؤية لا يستطيع الشخص المصاب به رؤية الجسم القريب بوضوح',1]],
+tf:[['المرآة المستوية هي عبارة عن سطح مستوٍ أملس (مصقول) ينعكس عنه الضوء انعكاسا منتظماً',1],['البُعد البؤري يمثّل المسافة بين قطب المرآة ومركز التكوّر',0],['المرايا المحدبة تعمل على توسيع مجال الرؤية',1],['معامل انكسار الوسط يساوي سرعة الضوء في الفراغ مقسومة على سرعة الضوء في الوسط',1],['يُطلق على المنظار الفلكي الكاسر "الميكروسكوب"',0]],
+mc:[{q:'الصور المتكونة في المرايا المستوية تكون دائماً:',o:['خيالية معتدلة مكبرة','خيالية معتدلة مصغرة','حقيقية مقلوبة طولها طول الجسم','خيالية معتدلة طولها طول الجسم'],a:3},
+{q:'الصورة التي تتكون من التقاء الأشعة المنعكسة ويمكن جمعها على حاجز تسمى صورة ............',o:['حقيقية','خيالية','مصغرة','مقلوبة'],a:0},
+{q:`وضع جسم طوله ${T}2 cm${E} أمام مرآة مقعرة نصف قطرها ${T}20 cm${E} وعلى بُعد ${T}30 cm${E} منها. فما بُعد الصورة؟`,o:['10 cm','15 cm','20 cm','30 cm'],a:1},
+{q:'"حاصل ضرب معامل انكسار الوسط الأول في جيب زاوية السقوط يساوي حاصل ضرب معامل انكسار الوسط الثاني في جيب زاوية الانكسار" هذا النص يُسمى: ............',o:['قانون الانعكاس','قانون مالوس','قانون سنل في الانكسار','قانون هوك'],a:2},
+{q:`تسقط حزمة ضوء من الهواء على قطعة من زجاج العدسات بزاوية ${T}30°${E} ما مقدار زاوية الانكسار؟ علماً بأن: ${T}n<sub>1</sub> = 1${E} للهواء و ${T}n<sub>2</sub> = 1.52${E} للزجاج`,fig:REFR,o:['19.2°','30.0°','11.4°','49.4°'],a:0},
+{q:'يُستخدم لعلاج قصر النظر:',o:['عدسة محدبة','عدسة مقعرة','مرآة مقعرة','مرآة محدبة'],a:1}]},
+
+{t:'اختبار الفصل (6،5) – الفيزياء 3 (1-3)',m:'نموذج ٢',
+bank:['المرآة المقعرة','قصر النظر','التفريق (التحليل)','المحور الرئيس','المرآة المحدبة'],
+match:[['خط مستقيم عمودي على سطح المرآة حيث يقسمها إلى نصفين',3],['سطح عاكس حوافّه منحنية بعيداً عن المشاهد',4],['تحلّل الضوء الأبيض إلى طيف من الألوان عند مروره خلال منشور زجاجي',2],['عيب في الرؤية لا يستطيع الشخص المصاب به رؤية الجسم البعيد بوضوح',1]],
+tf:[[`يُرمز لزاوية السقوط بالرمز ${T}θ<sub>r</sub>${E}`,0],['البُعد البؤري للمرآة المقعرة موجب',1],['عندما ينتقل الضوء إلى وسط معامل انكساره أقل تكون زاوية الانكسار أقل من زاوية السقوط',0],['تُعد الألياف البصرية تطبيقاً للانعكاس الكلي الداخلي',1],['تُسمى العدسة المحدبة بالعدسة المُجمّعة',1]],
+mc:[{q:'ينص قانون الانعكاس على أن: ............',o:['زاوية السقوط = زاوية الانعكاس','زاوية السقوط > زاوية الانعكاس','زاوية السقوط < زاوية الانعكاس','زاوية السقوط = ضعف زاوية الانعكاس'],a:0},
+{q:'خصائص الصورة المتكونة في الشكل المقابل',fig:MIRROR,o:['حقيقية مقلوبة مصغرة','حقيقية مقلوبة مكبرة','خيالية مقلوبة مصغرة','خيالية مقلوبة مكبرة'],a:1},
+{q:'الصور المتكونة نتيجة انعكاس الأشعة التي تسقط متوازية على مرآة كروية ذات قطر (ارتفاع) كبير ونصف قطر تكوّر صغير تكون على هيئة قرص وليست نقطة، يُسمى هذا العيب:',o:['الحيود','الاستقطاب','الزوغان اللّوني','الزوغان الكروي'],a:3},
+{q:'يُرمز للزاوية الحرجة بالرمز:',o:[`${T}θ<sub>i</sub>${E}`,`${T}θ<sub>r</sub>${E}`,`${T}θ<sub>o</sub>${E}`,`${T}θ<sub>c</sub>${E}`],a:3},
+{q:'تُسمى العدسة الأكثر سُمكاً عند الوسط مما عند الأطراف العدسة: ............',o:['المحدبة','المقعرة','المستوية','الرقيقة'],a:0},
+{q:`إذا وضع جسم على بُعد ${T}32 cm${E} من عدسة محدبة بُعدها البؤري ${T}8 cm${E} فإن صورته سوف تتكون في الجانب المعاكس للجسم وعلى بُعد: ............`,o:['32 cm','16 cm','11 cm','8 cm'],a:2}]},
+
+{t:'اختبار الفصل (7،6) – الفيزياء 3 (1-3)',m:'نموذج ٢',
+bank:['الضوء أحادي اللون','قصر النظر','التفريق (التحليل)','محزوز الحيود','طول النظر'],
+match:[['تحلّل الضوء الأبيض إلى طيف من الألوان عند مروره خلال منشور زجاجي',2],['عيب في الرؤية لا يستطيع الشخص المصاب به رؤية الجسم البعيد بوضوح',1],['الضوء الذي له طول موجي واحد فقط',0],['أداة مكونة من شقوق عدّة مفردة تسبب حيود الضوء',3]],
+tf:[['عندما ينتقل الضوء إلى وسط معامل انكساره أقل تكون زاوية الانكسار أقل من زاوية السقوط',0],['تُعد الألياف البصرية تطبيقاً للانعكاس الكلي الداخلي',1],['تُسمى العدسة المحدبة بالعدسة المُجمّعة',1],['أشعة الليزر من الأمثلة على الضوء المترابط',1],['النوع الأقل تكلفة من محزوزات الحيود هو محزوز النفاذ',0]],
+mc:[{q:'يُرمز للزاوية الحرجة بالرمز:',o:[`${T}θ<sub>i</sub>${E}`,`${T}θ<sub>r</sub>${E}`,`${T}θ<sub>o</sub>${E}`,`${T}θ<sub>c</sub>${E}`],a:3},
+{q:'تُسمى العدسة الأكثر سُمكاً عند الوسط مما عند الأطراف العدسة: ............',o:['المحدبة','المقعرة','المستوية','الرقيقة'],a:0},
+{q:`إذا وضع جسم على بُعد ${T}32 cm${E} من عدسة محدبة بُعدها البؤري ${T}8 cm${E} فإن صورته سوف تتكون في الجانب المعاكس للجسم وعلى بُعد: ............`,o:['32 cm','16 cm','11 cm','8 cm'],a:2},
+{q:'ظاهرة تكوّن طيف الألوان على فقاعة الصابون نتيجة التداخل البناء والهدام للموجات الضوئية تعرف بـ: ............',o:['الزوغان اللوني','الزوغان الكروي','الانعكاس الكلي الداخلي','التداخل في الأغشية الرقيقة'],a:3},
+{q:'الجهاز الذي يُقاس به الأطوال الموجية للضوء باستخدام محزوز الحيود يُعرف بـ: ............',o:['المنظار','المطياف','المجهر','الكشاف الكهربائي'],a:1},
+{q:`طُبقت تجربة يونج لقياس الطول الموجي للضوء الأحمر فتكوّن الهدب المضيء ذو الرتبة الأولى على بُعد ${T}21.1 mm${E} من الهدب المركزي المضيء. فإذا كان البعد بين الشقين ${T}0.0190 mm${E} ووضعت الشاشة على بُعد ${T}0.600 m${E} منهما، فما الطول الموجي للضوء الأحمر؟`,o:[`${T}6.68 × 10<sup>-7</sup> m${E}`,`${T}4.09 × 10<sup>-7</sup> m${E}`,`${T}3.52 × 10<sup>-5</sup> m${E}`,`${T}2.11 × 10<sup>-7</sup> m${E}`],a:0}]}
+];
+
+const L='abcd',KEY='phys3-quiz-v1';
+let st;try{st=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!st||!Array.isArray(st.ans))st={cur:0,ans:D.map(()=>({m:[],t:[],c:[]})),done:D.map(()=>false)};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id);
+
+function tabs(){$('tabs').innerHTML=D.map((d,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===st.cur}">${d.t.replace(' – الفيزياء 3 (1-3)','')}<small>${d.m}</small></button>`).join('')}
+
+function render(){
+ const d=D[st.cur],a=st.ans[st.cur],done=st.done[st.cur];
+ const cls=(ok)=>done?(ok?' ok':' bad'):'';
+ let h=`<div class="head"><h2>${d.t}</h2><span>${d.m} · الزمن 30 دقيقة · الدرجة 15</span></div>`;
+ h+=`<div class="qh">السؤال الأول: اختاري مصطلحاً علمياً مناسباً لكل عبارة من العبارات الموجودة في الجدول التالي:</div><div class="bank">${d.bank.map(b=>`<span>${b}</span>`).join('')}</div>`;
+ h+=d.match.map(([s,c],i)=>{const v=a.m[i];const ok=v===c;return `<div class="row${cls(ok)}"><span class="n">${i+1}</span><span>${s}</span><select data-k="m" data-i="${i}" aria-label="المصطلح للعبارة ${i+1}"><option value="">— اختاري —</option>${d.bank.map((b,j)=>`<option value="${j}"${v===j?' selected':''}>${b}</option>`).join('')}</select>${done&&!ok?`<span class="fix">الإجابة: ${d.bank[c]}</span>`:''}</div>`}).join('');
+ h+=`<div class="qh">السؤال الثاني: ضعي علامة (✓) أمام العبارة الصحيحة وعلامة (✗) أمام العبارة الخطأ فيما يأتي:</div>`;
+ h+=d.tf.map(([s,c],i)=>{const v=a.t[i];const ok=v===c;return `<div class="row${cls(ok)}"><span class="n">${i+1}</span><span>${s}</span><span class="tf"><button data-k="t" data-i="${i}" data-v="1" aria-pressed="${v===1}" aria-label="صح">✓</button><button data-k="t" data-i="${i}" data-v="0" aria-pressed="${v===0}" aria-label="خطأ">✗</button></span>${done&&!ok?`<span class="fix">الإجابة: ${c?'✓ صحيحة':'✗ خطأ'}</span>`:''}</div>`}).join('');
+ h+=`<div class="qh">السؤال الثالث: اختاري الإجابة الصحيحة في كل مما يأتي:</div><div class="mc">`;
+ h+=d.mc.map((q,i)=>{const v=a.c[i];const ok=v===q.a;return `<div class="card${cls(ok)}"><p><b>(${i+1})</b> ${q.q}</p>${q.fig?`<div class="fig">${q.fig}</div>`:''}${q.o.map((o,j)=>`<button class="opt" data-k="c" data-i="${i}" data-v="${j}" aria-pressed="${v===j}"><i>${L[j]}.</i><span>${o}</span></button>`).join('')}${done&&!ok?`<span class="fix">الإجابة: ${L[q.a]}. ${q.o[q.a]}</span>`:''}</div>`}).join('');
+ h+=`</div>`;
+ $('sheet').innerHTML=h;score();
+}
+
+function score(){
+ const d=D[st.cur],a=st.ans[st.cur];
+ const n=a.m.filter(x=>x!=null&&x!=='').length+a.t.filter(x=>x!=null).length+a.c.filter(x=>x!=null).length;
+ if(st.done[st.cur]){let s=0;d.match.forEach((x,i)=>{if(a.m[i]===x[1])s++});d.tf.forEach((x,i)=>{if(a.t[i]===x[1])s++});d.mc.forEach((x,i)=>{if(a.c[i]===x.a)s++});
+  $('score').innerHTML=`درجتك: <em>${s}</em> / 15 ${s===15?'— ممتاز!':''}`}
+ else $('score').textContent=`أجبتِ ${n} من 15`;
+}
+
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;st.cur=+b.dataset.i;save();tabs();render();scrollTo({top:0})});
+$('sheet').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||st.done[st.cur])return;st.ans[st.cur][b.dataset.k][+b.dataset.i]=+b.dataset.v;save();render()});
+$('sheet').addEventListener('change',e=>{const s=e.target;if(s.dataset.k!=='m')return;if(st.done[st.cur]){render();return}st.ans[st.cur].m[+s.dataset.i]=s.value===''?null:+s.value;save();score()});
+$('check').addEventListener('click',()=>{st.done[st.cur]=true;save();render()});
+$('reset').addEventListener('click',()=>{st.ans[st.cur]={m:[],t:[],c:[]};st.done[st.cur]=false;save();render()});
+tabs();render();
+}
+</script>
+</body>
+</html>
